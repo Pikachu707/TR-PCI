@@ -1,4 +1,19 @@
+<div align="center">
+  <img src="./logo.svg" width="560" alt="TR-PCI logo">
 
+  <br/>
+
+  <p>
+    <strong>Topology-Regularized Causal Inference for Points of Interest (POI) Identification</strong>
+  </p>
+
+  <p>
+    <img alt="License" src="https://img.shields.io/badge/license-Research--Only-critical?style=flat-square">
+    <img alt="Python" src="https://img.shields.io/badge/python-3.x-blue?style=flat-square">
+    <img alt="Platform" src="https://img.shields.io/badge/platform-Linux%20%7C%20eBPF-informational?style=flat-square">
+    <img alt="Status" src="https://img.shields.io/badge/status-research%20prototype-yellow?style=flat-square">
+  </p>
+</div>
 
 ---
 
