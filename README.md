@@ -4,7 +4,7 @@
   <br/>
 
   <p>
-    <strong>Topology-Regularized Causal Backbone Inference &amp; Reverse Semantic Deviation Analysis for Encrypted C2 Traceback</strong>
+    <strong>Topology-Regularized Causal Inference for Points of Interest (POI) Identification</strong>
   </p>
 
   <p>
