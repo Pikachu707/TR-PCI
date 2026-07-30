@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.svg" width="660" alt="TR-PCI logo">
+  <img src="./logo.svg" width="760" alt="TR-PCI logo">
 
   <br/>
 
