@@ -1,22 +1,34 @@
 <div align="center">
+  <img src="./logo.svg" width="560" alt="TR-PCI logo">
 
-# TR-PCI / R-CSDA
+  <br/>
 
-### Topology-Regularized Causal Inference for Points of Interest (POI) Identification
+  <p>
+    <strong>Topology-Regularized Causal Backbone Inference &amp; Reverse Semantic Deviation Analysis for Encrypted C2 Traceback</strong>
+  </p>
 
-*A kernel-to-graph pipeline for provenance-based attack reconstruction*
-
+  <p>
+    <img alt="License" src="https://img.shields.io/badge/license-Research--Only-critical?style=flat-square">
+    <img alt="Python" src="https://img.shields.io/badge/python-3.x-blue?style=flat-square">
+    <img alt="Platform" src="https://img.shields.io/badge/platform-Linux%20%7C%20eBPF-informational?style=flat-square">
+    <img alt="Status" src="https://img.shields.io/badge/status-research%20prototype-yellow?style=flat-square">
+  </p>
+</div>
 
 ---
 
 ## Overview
 
-This repository contains a two-stage system for reconstructing and explaining attacker behavior from raw kernel telemetry:
+TR-PCI is a two-stage system for reconstructing and explaining attacker behavior from raw kernel telemetry:
 
 1. **Full-kernelspace eBPF auditing** (`ebpf_probe.py`) — a container-aware sensor that captures process, file, and network activity directly from the kernel, with no reliance on userspace hooking.
 2. **TR-PCI + R-CSDA analysis engine** (`tr-pci-rcsda.py`) — a graph-based inference pipeline that ingests the resulting audit logs, extracts a *causal backbone* of the provenance graph, and performs reverse semantic traceback to isolate attacker-relevant subgraphs, surfaced through an interactive web dashboard.
 
 Together they form an end-to-end path from raw syscalls to an explainable, analyst-facing attack graph — built for identifying command-and-control (C2) activity and other adversarial behavior hidden inside high-volume host and network telemetry.
+
+<p align="center">
+  <img width="800" alt="TR-PCI / R-CSDA interactive dashboard" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
+</p>
 
 ## Key Features
 
@@ -39,11 +51,11 @@ Together they form an end-to-end path from raw syscalls to an explainable, analy
 ## Architecture
 
 ```
-┌─────────────────┐     ┌───────────────────┐     ┌──────────────────────┐     ┌───────────────────┐
-│   ebpf_probe.py  │ --> │  audit_HH.json     │ --> │  tr-pci-rcsda.py      │ --> │  Interactive        │
-│  (kernel sensor) │     │  (rotating logs)   │     │  TR-PCI backbone +    │     │  dashboard (HTTP)   │
-│                  │     │                    │     │  R-CSDA traceback     │     │                     │
-└─────────────────┘     └───────────────────┘     └──────────────────────┘     └───────────────────┘
+┌──────────────────┐     ┌────────────────────┐     ┌────────────────────────┐     ┌────────────────────┐
+│   ebpf_probe.py   │ --> │   audit_HH.json     │ --> │   tr-pci-rcsda.py       │ --> │   Interactive        │
+│  (kernel sensor)  │     │  (rotating logs)    │     │  TR-PCI backbone +      │     │   dashboard (HTTP)   │
+│                   │     │                     │     │  R-CSDA traceback       │     │                     │
+└──────────────────┘     └────────────────────┘     └────────────────────────┘     └────────────────────┘
 ```
 
 ## Repository Structure
@@ -54,6 +66,8 @@ Together they form an end-to-end path from raw syscalls to an explainable, analy
 | `tr-pci-rcsda.py` | Offline analysis engine: ingests audit logs, runs TR-PCI backbone extraction and R-CSDA traceback, and serves the interactive dashboard |
 | `dashboard.html.zip` | Packaged front-end assets for the dashboard |
 | `attack scenario.pdf` | Reference walkthrough of an example attack scenario reconstructed by the pipeline |
+| `logo.svg` | Project logo |
+| `LICENSE` | Research-only, non-commercial license terms |
 
 ## Requirements
 
@@ -87,11 +101,30 @@ python3 tr-pci-rcsda.py "./audit_logs/**/audit_*.json"
 
 This computes the TR-PCI causal backbone and R-CSDA traceback over the ingested logs, generates `tr-pci-rcsda.html`, and starts a local web server (default port `8000`) hosting the interactive graph.
 
-## Research Dataset (Released via Zenodo)
+## Dataset
 
-The dataset include ~70GB telemetry data after decompressing. 
+A full telemetry dataset used in our evaluation is released via **Zenodo** (~70 GB uncompressed). It includes raw eBPF audit logs and reconstructed provenance graphs for the attack scenarios documented in `attack scenario.pdf`.
 
-<img width="861" height="520" alt="截屏2026-07-30 21 38 08" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
+| | |
+|---|---|
+| **Size** | ~70 GB (decompressed) |
+| **Contents** | Raw audit logs, rotated JSON shards, reconstructed graph snapshots |
+| **Access** | will be released after peer-review |
+
+<img width="861" height="520" alt="截屏2026-07-30 21 38 08" src="https://github.com/user-attachments/assets/591dccc5-0ada-41d6-a3e4-4320b68ecff3" />
 
 
+> The dataset is released under the same research-only terms as this repository — see [License](#license).
+
+## Citation
+
+If you use this code or dataset in your research, please cite the associated paper. A full citation entry will be added here upon publication.
+
+## License
+
+This project is released under a **Research Use Only** license — see [`LICENSE`](./LICENSE) for full terms.
+
+In short:
+- ✅ Free to use, modify, and redistribute for **academic and non-commercial research purposes**.
+- ❌ **Commercial use is not permitted** without prior written permission from the authors.
 
