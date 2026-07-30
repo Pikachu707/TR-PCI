@@ -94,7 +94,4 @@ The dataset include ~70GB telemetry data after decompressing.
 <img width="861" height="520" alt="截屏2026-07-30 21 38 08" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
 
 
-## Disclaimer
-
-This project is a research prototype released in support of academic work on provenance-based intrusion detection. It is intended for use in controlled, authorized environments (e.g., testbeds, sandboxed VMs) and has not been hardened for production deployment.
 
