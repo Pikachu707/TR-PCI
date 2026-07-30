@@ -24,12 +24,6 @@ TR-PCI is a two-stage system for reconstructing and explaining attacker behavior
 1. **Full-kernelspace eBPF auditing** (`ebpf_probe.py`) — a container-aware sensor that captures process, file, and network activity directly from the kernel, with no reliance on userspace hooking.
 2. **TR-PCI + R-CSDA analysis engine** (`tr-pci-rcsda.py`) — a graph-based inference pipeline that ingests the resulting audit logs, extracts a *causal backbone* of the provenance graph, and performs reverse semantic traceback to isolate attacker-relevant subgraphs, surfaced through an interactive web dashboard.
 
-Together they form an end-to-end path from raw syscalls to an explainable, analyst-facing attack graph — built for identifying command-and-control (C2) activity and other adversarial behavior hidden inside high-volume host and network telemetry.
-
-<p align="center">
-  <img width="800" alt="TR-PCI / R-CSDA interactive dashboard" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
-</p>
-
 ## Key Features
 
 **Kernel-space audit sensor**
