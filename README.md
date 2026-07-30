@@ -6,11 +6,6 @@
 
 *A kernel-to-graph pipeline for provenance-based attack reconstruction*
 
-</div>
-
-<p align="center">
-  <img width="861" height="520" alt="TR-PCI / R-CSDA interactive dashboard" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
-</p>
 
 ---
 
@@ -92,9 +87,12 @@ python3 tr-pci-rcsda.py "./audit_logs/**/audit_*.json"
 
 This computes the TR-PCI causal backbone and R-CSDA traceback over the ingested logs, generates `tr-pci-rcsda.html`, and starts a local web server (default port `8000`) hosting the interactive graph.
 
+## Research Dataset (Released via Zenodo)
+
+<img width="861" height="520" alt="截屏2026-07-30 21 38 08" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
+
+
 ## Disclaimer
 
 This project is a research prototype released in support of academic work on provenance-based intrusion detection. It is intended for use in controlled, authorized environments (e.g., testbeds, sandboxed VMs) and has not been hardened for production deployment.
 
-
-<img width="861" height="520" alt="截屏2026-07-30 21 38 08" src="https://github.com/user-attachments/assets/339032e4-8026-4b5f-ab3f-31be01681437" />
