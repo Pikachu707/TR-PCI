@@ -2,7 +2,7 @@
 
 # TR-PCI / R-CSDA
 
-### Topology-Regularized Causal Backbone Inference & Reverse Semantic Deviation Analysis for Encrypted C2 Traceback
+### Topology-Regularized Causal Inference for Points of Interest (POI) Identification
 
 *A kernel-to-graph pipeline for provenance-based attack reconstruction*
 
