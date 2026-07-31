@@ -95,9 +95,15 @@ python3 tr-pci-rcsda.py "./audit_logs/**/audit_*.json"
 
 This computes the TR-PCI causal backbone and R-CSDA traceback over the ingested logs, generates `tr-pci-rcsda.html`, and starts a local web server (default port `8000`) hosting the interactive graph.
 
+## Ground-Truth Validation
+
+TR-PCI is evaluated against the same **15 confirmed real-world attack campaigns (A1–A15)** used to validate [keXDR](https://github.com/Pikachu707/keXDR), our companion kernel-native host–network provenance system built on the same telemetry — spanning Log4j, Docker API abuse, ActiveMQ RCE, the Condi/Orbit botnet, telnetd RCE, and more.
+
+See keXDR's [`CAMPAIGN_DOSSIER.md`](https://github.com/Pikachu707/keXDR/blob/main/CAMPAIGN_DOSSIER.md) for the full per-campaign breakdown, mapping each campaign to its raw audit log and independently corroborating it against public CVE records and vendor threat-intel reporting.
+
 ## Dataset
 
-A full telemetry dataset used in our evaluation is released via **Zenodo** (~70 GB uncompressed). It includes raw eBPF audit logs and reconstructed provenance graphs for the attack scenarios documented in `attack scenario.pdf`.
+A full telemetry dataset used in our evaluation is released via **Zenodo** (~70 GB uncompressed). It includes raw eBPF audit logs and reconstructed provenance graphs for the attack scenarios documented in `attack scenario.pdf` and cross-referenced in the [Ground-Truth Validation](#ground-truth-validation) dossier above.
 
 | | |
 |---|---|
@@ -105,8 +111,7 @@ A full telemetry dataset used in our evaluation is released via **Zenodo** (~70 
 | **Contents** | Raw audit logs, rotated JSON shards, reconstructed graph snapshots |
 | **Access** | will be released after peer-review |
 
-<img width="861" height="520" alt="截屏2026-07-30 21 38 08" src="https://github.com/user-attachments/assets/591dccc5-0ada-41d6-a3e4-4320b68ecff3" />
-
+<img width="861" height="520" alt="TR-PCI / R-CSDA interactive dashboard" src="https://github.com/user-attachments/assets/591dccc5-0ada-41d6-a3e4-4320b68ecff3" />
 
 > The dataset is released under the same research-only terms as this repository — see [License](#license).
 
@@ -121,4 +126,3 @@ This project is released under a **Research Use Only** license — see [`LICENSE
 In short:
 - ✅ Free to use, modify, and redistribute for **academic and non-commercial research purposes**.
 - ❌ **Commercial use is not permitted** without prior written permission from the authors.
-
