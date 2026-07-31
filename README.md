@@ -60,6 +60,7 @@ TR-PCI is a two-stage system for reconstructing and explaining attacker behavior
 | `tr-pci-rcsda.py` | Offline analysis engine: ingests audit logs, runs TR-PCI backbone extraction and R-CSDA traceback, and serves the interactive dashboard |
 | `dashboard.html.zip` | Packaged front-end assets for the dashboard |
 | `attack scenario.pdf` | Reference walkthrough of an example attack scenario reconstructed by the pipeline |
+| `CAMPAIGN_DOSSIER.md` | Ground-truth cross-reference for 15 validated real-world attack campaigns (A1–A15), mapping each to its raw audit log and public CVE/threat-intel references |
 | `logo.svg` | Project logo |
 | `LICENSE` | Research-only, non-commercial license terms |
 
@@ -97,9 +98,9 @@ This computes the TR-PCI causal backbone and R-CSDA traceback over the ingested 
 
 ## Ground-Truth Validation
 
-TR-PCI is evaluated against the same **15 confirmed real-world attack campaigns (A1–A15)** used to validate [keXDR](https://github.com/Pikachu707/keXDR), our companion kernel-native host–network provenance system built on the same telemetry — spanning Log4j, Docker API abuse, ActiveMQ RCE, the Condi/Orbit botnet, telnetd RCE, and more.
+TR-PCI's detection results are cross-validated against **15 confirmed real-world attack campaigns (A1–A15)**, each traced to a specific raw audit log and independently corroborated against public CVE records and vendor threat-intel reporting — spanning Log4j, Docker API abuse, ActiveMQ RCE, the Condi/Orbit botnet, telnetd RCE, and more.
 
-See keXDR's [`CAMPAIGN_DOSSIER.md`](https://github.com/Pikachu707/keXDR/blob/main/CAMPAIGN_DOSSIER.md) for the full per-campaign breakdown, mapping each campaign to its raw audit log and independently corroborating it against public CVE records and vendor threat-intel reporting.
+See [`CAMPAIGN_DOSSIER.md`](./CAMPAIGN_DOSSIER.md) for the full per-campaign breakdown, evidence mapping, and reference citations.
 
 ## Dataset
 
