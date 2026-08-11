@@ -73,7 +73,7 @@ corroborate the CVE/malware family.
 | [2] https://github.com/pimps/CVE-2017-5645/blob/master/log4j%20advisory.txt | Third Party Advisory, Exploit |
 | [3] https://access.redhat.com/errata/RHSA-2017:1801 | Vendor Advisory, Patch |
 
-### CVE-2024-4110 / CVE-2024-41110 Detail — A2, A9
+### CVE-2024-41110 / CVE-2024-41110 Detail — A2, A9
 
 | Hyperlink | Resource |
 |---|---|
