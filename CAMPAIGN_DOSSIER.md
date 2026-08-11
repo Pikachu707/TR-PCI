@@ -38,7 +38,7 @@ corroborate the CVE/malware family.
 | **A6** | CoinMiner Campaign (wgOh1s3 & lrt → poop[.]me) | `audit-10.json`, "CoinMiner" + "Possible botnet Activities" segments | Same file as A5 — reflects the wgOh1s3 pivot in paper Fig. 6 (Condi dropper → wgOh1s3 hub → lrt cryptominer) | 0.840 | [17] |
 | **A7** | CVE-2025-55182 (NEXTJS) | `audit-12.json` (2026-01-16) | Command line captured verbatim: `/usr/bin/chmod +x [script].sh`; PID 2248793 | 0.920 | [12]–[14] |
 | **A8** | CoinMiner Variant (dab593mn & lrt → api.snavpcraft[.]io) | `audit-14.json` (2026-01-18) | "Stealth C2/Hidden C2 Sink" node, IOC `85.234.131(.)209`; `portainer` process chain | 0.870 | [19], [20] |
-| **A9** | CVE-2024-4110 (DOCKER) | `audit-14.json` (2026-01-18) — same file as A8, captioned "Docker and CoinMiner Variant" | Docker exploitation chain preceding the coinminer drop; paper groups A6–A8 as "Mixed RCE & CoinMiner" | 0.850 | [4]–[7] |
+| **A9** | CVE-2024-41110 (DOCKER) | `audit-14.json` (2026-01-18) — same file as A8, captioned "Docker and CoinMiner Variant" | Docker exploitation chain preceding the coinminer drop; paper groups A6–A8 as "Mixed RCE & CoinMiner" | 0.850 | [4]–[7] |
 | **A10** | CVE-2026-24061 (TELNETD) | `audit-23.json` (2026-02-04) | Large starburst fan-out from single telnetd-exploited host; crontab-based persistence | 0.880 | [21]–[25] |
 | **A11** | CVE-2026-24061 (TELNETD) | `audit-12.json` (2026-02-05) | Second starburst graph, red Shellcode(RWX) edge, consistent with xmrig hand-off | 0.860 | [21], [23], [26] |
 | **A12** | CVE-2023-46604 (ACTIVEMQ) | `audit-21.json` (2026-02-13) | Root of the ActiveMQ graph; `C1 CompilerThread` and `softirq` nodes visible in same file | 0.910 | [27]–[29] |
