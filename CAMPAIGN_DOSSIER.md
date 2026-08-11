@@ -4,8 +4,7 @@
 
 **Sources reconciled in this document:**
 1. `attack_scenario.pdf` — raw SIEM/eBPF provenance-graph screenshots (audit-06/07/10/12/14/17/18/21/23.json)
-2. `TR-PCI.pdf` — *"Topology-Regularized Causal Inference for Points of Interest (POI) Identification"*, Table 1(B), Table 2, Fig. 4–7, Fig. 9–12
-3. Public vulnerability advisories and vendor threat-intel reports (current as of 2026-07-22)
+2. Public vulnerability advisories and vendor threat-intel reports (current as of 2026-07-22)
 
 This README is the single cross-reference point: for each of the 15
 confirmed campaigns (A1–A15), it shows which raw audit file backs it, what
