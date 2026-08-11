@@ -31,7 +31,7 @@ corroborate the CVE/malware family.
 | A-ID | CVE / Threat Family | Raw SIEM File | Screenshot Evidence | Local Precision (Ours) | Ref. |
 |---|---|---|---|---|---|
 | **A1** | CVE-2017-5645 (LOG4J) | `audit-17.json` (2026-01-13) | IOC `178.16.52(.)208`, domain `rootcanary(.)com` | 0.880 | [1]–[3] |
-| **A2** | CVE-2024-4110 (DOCKER) | `audit-06.json` (2026-01-14) | `portainer`/`sh` stealth-chain node, IOC `45.59.101(.)178` | 0.850 | [4]–[7] |
+| **A2** | CVE-2024-41110 (DOCKER) | `audit-06.json` (2026-01-14) | `portainer`/`sh` stealth-chain node, IOC `45.59.101(.)178` | 0.850 | [4]–[7] |
 | **A3** | CVE-2025-54068 (LIVEWIRE) | `audit-07.json` (2026-01-14) | IOC `178.128.242(.)134`, tagged "Mirai malware" | 0.910 | [8]–[10] |
 | **A4** | CVE-2025-55182 (NEXTJS) | `audit-18.json` (2026-01-14) | Command line captured verbatim: `/bin/chmod 777 logicdr.sh`; IOC `193.142.147(.)209` | 0.890 | [11]–[15] |
 | **A5** | Condi/Orbit Botnet | `audit-10.json` (2026-01-15), parts 00–07 | Repeated `dropbear` spawns; Stealth-C2 IOCs `83.168.105(.)129`, `15.184.16(.)243`, `91.108.9(.)49`, `162.19.37(.)118`, `171.225.223(.)29`, `191.96.229(.)137`, `96.30.193(.)133`, `46.205.203(.)114`, `83.168.94(.)237` | 0.860 | [16]–[18] |
