@@ -57,7 +57,7 @@ corroborate the CVE/malware family.
 | Mixed Container RCE & Botnet | A1–A4 | `audit-17.json`, `audit-06.json`, `audit-07.json`, `audit-18.json` |
 | Condi/Orbit Botnet | A5 | `audit-10.json` |
 | Mixed RCE & CoinMiner | A6–A8 | `audit-10.json` (CoinMiner segment), `audit-14.json` |
-| CVE-2024-4110 (Docker) | A9 | `audit-14.json` |
+| CVE-2024-41110 (Docker) | A9 | `audit-14.json` |
 | Telnetd RCE | A10–A11 | `audit-23.json`, `audit-12.json` (02-05) |
 | ActiveMQ Fileless | A12–A15 | `audit-21.json` |
 
